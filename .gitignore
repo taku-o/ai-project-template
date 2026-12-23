@@ -29,6 +29,7 @@ node_modules/
 .env.local
 
 # cc-sdd
+.claude/skills/kiro-adr/
 .claude/skills/kiro-debug/
 .claude/skills/kiro-discovery/
 .claude/skills/kiro-impl/
@@ -46,6 +47,9 @@ node_modules/
 .claude/skills/kiro-validate-gap/
 .claude/skills/kiro-validate-impl/
 .claude/skills/kiro-verify-completion/
+
+# adr
+.claude/skills/adr/
 
 # Project Files
 .cursor/hooks/stop_words_rules.json
