@@ -56,7 +56,13 @@ feature名が空の場合：
 - **問題が報告されなかった場合**:
   そのまま Step 3 に進んでください。
 
-### Step 3: `/kiro-complete-tasks` の実行
+### Step 3: `code-comment-minimal` スキルの実行
+
+`code-comment-minimal` スキルが利用できる場合のみ、スキルを実行し、対象featureの実装で追加・変更したソースコードから、不要なコメントを取り除いてください。
+
+スキルが見つからない場合は、処理を中止せずに Step 4 に進んでください。
+
+### Step 4: `/kiro-complete-tasks` の実行
 
 `/kiro-complete-tasks {feature} {task-numbers}` を実行してください（タスク番号が省略された場合は `/kiro-complete-tasks {feature}` として実行）。
 
