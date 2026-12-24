@@ -49,7 +49,7 @@ node_modules/
 .claude/skills/kiro-verify-completion/
 
 # adr
-.claude/skills/adr/
+.claude/skills/adr
 
 # Project Files
 .cursor/hooks/stop_words_rules.json
